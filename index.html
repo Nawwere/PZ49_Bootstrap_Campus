@@ -21,20 +21,25 @@
       <p class="page-lead">Вкладки, ответы на вопросы и окно записи.</p>
       <section class="section-card">
         <h2>Информация</h2>
-        <!-- TODO 1: data-bs-toggle и data-bs-target для вкладок -->
         <ul class="nav nav-tabs" id="campusTabs" role="tablist">
           <li class="nav-item" role="presentation">
-            <button class="nav-link active" id="courses-tab" type="button">
+            <button class="nav-link active" id="courses-tab" type="button"
+              role="tab" aria-controls="courses" aria-selected="true"
+              data-bs-toggle="tab" data-bs-target="#courses">
               Курсы
             </button>
           </li>
           <li class="nav-item" role="presentation">
-            <button class="nav-link" id="schedule-tab" type="button">
+            <button class="nav-link" id="schedule-tab" type="button"
+              role="tab" aria-controls="schedule" aria-selected="false"
+              data-bs-toggle="tab" data-bs-target="#schedule">
               Расписание
             </button>
           </li>
           <li class="nav-item" role="presentation">
-            <button class="nav-link" id="contacts-tab" type="button">
+            <button class="nav-link" id="contacts-tab" type="button"
+              role="tab" aria-controls="contacts" aria-selected="false"
+              data-bs-toggle="tab" data-bs-target="#contacts">
               Контакты
             </button>
           </li>
